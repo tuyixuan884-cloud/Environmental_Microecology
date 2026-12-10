@@ -1,0 +1,8 @@
+"pattern","count"
+"Home",14
+"Office",7
+"Vehicle",17
+"Home + Office",13
+"Home + Vehicle",9
+"Office + Vehicle",11
+"Home + Office + Vehicle",80

@@ -1,0 +1,11 @@
+"feature","detected","in_DA"
+"Staphylococcus",TRUE,TRUE
+"Pseudomonas",TRUE,TRUE
+"Acinetobacter",TRUE,TRUE
+"Streptococcus",TRUE,TRUE
+"Escherichia-Shigella",TRUE,FALSE
+"Haemophilus",TRUE,TRUE
+"Neisseria",TRUE,TRUE
+"Fusobacterium",TRUE,TRUE
+"Porphyromonas",TRUE,TRUE
+"Rickettsia",TRUE,TRUE
