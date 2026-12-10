@@ -1,0 +1,4 @@
+"env","n_samples","nodes","edges","positive_edges","negative_edges","density","mean_degree","isolates","modularity","transitivity","components"
+"Home",20,50,164,85,79,0.133877551020408,6.56,3,0.334730359277727,0.550724637681159,5
+"Office",20,50,48,28,20,0.0391836734693878,1.92,27,0.296192308072674,0.609375,30
+"Vehicle",20,50,8,7,1,0.00653061224489796,0.32,35,0.845145017825325,0,42

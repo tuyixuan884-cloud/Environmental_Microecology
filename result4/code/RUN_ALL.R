@@ -1,0 +1,2 @@
+a<-commandArgs(TRUE);root<-normalizePath(if(length(a))a[1] else '.');B<-if(length(a)>1)a[2] else '500';here<-dirname(normalizePath(sub('^--file=','',grep('^--file=',commandArgs(FALSE),value=TRUE)[1])));rs<-file.path(R.home('bin'),'Rscript')
+for(n in c('analyze_result4.R','finalize_network_tables.R','plot_result4.R')){status<-system2(rs,c(shQuote(file.path(here,n)),shQuote(root),if(n=='analyze_result4.R')B));if(status!=0)stop('Failed: ',n)}
