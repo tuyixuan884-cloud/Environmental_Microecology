@@ -1,0 +1,13 @@
+"kingdom","rank","env","max_absolute_percentage_point_difference","spearman"
+"bacteria","Phylum","Home",0.153282727708703,0.999587723316537
+"bacteria","Phylum","Office",0,1
+"bacteria","Phylum","Vehicle",0,1
+"bacteria","Genus","Home",0.18917360332044,0.999724197530841
+"bacteria","Genus","Office",9.97465998686664e-16,1
+"bacteria","Genus","Vehicle",9.8879238130678e-15,1
+"fungi","Phylum","Home",0.315093312385206,1
+"fungi","Phylum","Office",0,1
+"fungi","Phylum","Vehicle",0,1
+"fungi","Genus","Home",0.382551384860799,0.999796353779189
+"fungi","Genus","Office",9.75781955236954e-17,1
+"fungi","Genus","Vehicle",1.0842021724855e-16,1

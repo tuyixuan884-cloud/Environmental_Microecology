@@ -1,0 +1,101 @@
+"OTU_ID","taxonomy","Phylum","Genus","mean_relative"
+"OTU_19","d__Bacteria; p__Bacillota; c__Bacilli; o__Staphylococcales; f__Staphylococcaceae; g__Staphylococcus","Bacillota","Staphylococcus",0.0306457463472754
+"OTU_20","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Burkholderiales; f__Burkholderiaceae; g__Ralstonia","Pseudomonadota","Ralstonia",0.0249628050199354
+"OTU_15283","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Rhodobacterales; f__Paracoccaceae; g__Paracoccus","Pseudomonadota","Paracoccus",0.0242783372421879
+"OTU_11","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Pseudomonadales; f__Moraxellaceae; g__Enhydrobacter","Pseudomonadota","Enhydrobacter",0.0206973469050137
+"OTU_221","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Pseudomonadales; f__Moraxellaceae; g__Acinetobacter","Pseudomonadota","Acinetobacter",0.0159579354867666
+"OTU_12080","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Micrococcales; f__Micrococcaceae; g__Kocuria","Actinomycetota","Kocuria",0.010649733481995
+"OTU_11721","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Micrococcales; f__Micrococcaceae","Actinomycetota","Others",0.00971390350487562
+"OTU_328","d__Bacteria; p__Bacillota; c__Bacilli; o__Lactobacillales; f__Streptococcaceae; g__Streptococcus","Bacillota","Streptococcus",0.00963936996306605
+"OTU_11586","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Mycobacteriales; f__Corynebacteriaceae; g__Corynebacterium","Actinomycetota","Corynebacterium",0.00904834748323825
+"OTU_11883","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Micrococcales; f__Micrococcaceae; g__Micrococcus","Actinomycetota","Micrococcus",0.00810925224485723
+"OTU_95","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Pseudomonadales; f__Moraxellaceae; g__Acinetobacter","Pseudomonadota","Acinetobacter",0.00803264576733263
+"OTU_16077","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Hyphomicrobiales; f__Beijerinckiaceae; g__Methylobacterium","Pseudomonadota","Methylobacterium",0.00749124076624411
+"OTU_17067","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Sphingomonadales; f__Sphingomonadaceae; g__Sphingomonas","Pseudomonadota","Sphingomonas",0.00741269669484956
+"OTU_10068","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Micrococcales; f__Dermabacteraceae; g__Brachybacterium","Actinomycetota","Brachybacterium",0.00713443796276058
+"OTU_12357","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Micrococcales; f__Micrococcaceae; g__Kocuria","Actinomycetota","Kocuria",0.00621306956310615
+"OTU_599","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Enterobacterales; f__Enterobacteriaceae","Pseudomonadota","Others",0.00615853385593375
+"OTU_11566","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Mycobacteriales; f__Corynebacteriaceae; g__Corynebacterium","Actinomycetota","Corynebacterium",0.00517035889064311
+"OTU_975","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Burkholderiales; f__Burkholderiaceae; g__Burkholderia-Caballeronia-Paraburkholderia","Pseudomonadota","Burkholderia-Caballeronia-Paraburkholderia",0.00493366371798341
+"OTU_91","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Pseudomonadales; f__Moraxellaceae; g__Acinetobacter","Pseudomonadota","Acinetobacter",0.00487045679699334
+"OTU_879","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Burkholderiales; f__Burkholderiaceae; g__Pandoraea","Pseudomonadota","Pandoraea",0.0047610496988973
+"OTU_11602","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Micrococcales; f__Micrococcaceae; g__Kocuria","Actinomycetota","Kocuria",0.00473179406225181
+"OTU_443","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Burkholderiales; f__Oxalobacteraceae; g__Massilia","Pseudomonadota","Massilia",0.00471044933419661
+"OTU_11219","d__Bacteria; p__Deinococcota; c__Deinococci; o__Deinococcales; f__Deinococcaceae; g__Deinococcus; s__Deinococcus_wulumuqiensis","Deinococcota","Deinococcus",0.00464210586882097
+"OTU_17537","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Rhodobacterales; f__Paracoccaceae; g__Paracoccus","Pseudomonadota","Paracoccus",0.00449108942715378
+"OTU_98","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Pseudomonadales; f__Moraxellaceae; g__Acinetobacter; s__Acinetobacter_ursingii","Pseudomonadota","Acinetobacter",0.00410706622616478
+"OTU_16518","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Caulobacterales; f__Caulobacteraceae; g__Brevundimonas","Pseudomonadota","Brevundimonas",0.00403728541732937
+"OTU_17081","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Rhodobacterales; f__Paracoccaceae; g__Rubellimicrobium; s__uncultured_bacterium","Pseudomonadota","Rubellimicrobium",0.00395215732191793
+"OTU_21399","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Rhodobacterales; f__Paracoccaceae; g__Rubellimicrobium","Pseudomonadota","Rubellimicrobium",0.00389704821217557
+"OTU_17084","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Sphingomonadales; f__Sphingomonadaceae","Pseudomonadota","Others",0.00384760027235545
+"OTU_11887","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Mycobacteriales; f__Nocardiaceae; g__Rhodococcus","Actinomycetota","Rhodococcus",0.00377760082855156
+"OTU_12001","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Micrococcales; f__Micrococcaceae; g__Kocuria","Actinomycetota","Kocuria",0.00366693409753482
+"OTU_1949","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Burkholderiales; f__Oxalobacteraceae; g__Massilia","Pseudomonadota","Massilia",0.00353068510931906
+"OTU_11838","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Frankiales; f__Geodermatophilaceae; g__Blastococcus","Actinomycetota","Blastococcus",0.00347823575963676
+"OTU_13000","d__Bacteria; p__Cyanobacteriota; c__Cyanobacteriia; o__Cyanobacteriales; f__Chroococcidiopsaceae; g__Chroococcidiopsis_PCC_7203","Cyanobacteriota","Chroococcidiopsis_PCC_7203",0.00343294428317744
+"OTU_19434","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Rhodobacterales; f__Paracoccaceae; g__Paracoccus","Pseudomonadota","Paracoccus",0.00337941339718871
+"OTU_16200","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Azospirillales; f__Azospirillaceae; g__Skermanella","Pseudomonadota","Skermanella",0.00334503260809217
+"OTU_17010","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Hyphomicrobiales; f__Beijerinckiaceae; g__Methylorubrum","Pseudomonadota","Methylorubrum",0.00331734143220523
+"OTU_3279","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Pseudomonadales; f__Pseudomonadaceae; g__Pseudomonas","Pseudomonadota","Pseudomonas",0.0032863773662281
+"OTU_6605","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Micrococcales; f__Micrococcaceae; g__Nesterenkonia","Actinomycetota","Nesterenkonia",0.00321340314450574
+"OTU_1181","d__Bacteria; p__Bacillota; c__Bacilli; o__Exiguobacterales; f__Exiguobacteraceae; g__Exiguobacterium","Bacillota","Exiguobacterium",0.00317175909496119
+"OTU_980","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Burkholderiales; f__Burkholderiaceae; g__Limnobacter; s__uncultured_bacterium","Pseudomonadota","Limnobacter",0.00316208448218157
+"OTU_322","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Enterobacterales","Pseudomonadota","Others",0.0030850380331992
+"OTU_12002","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Micrococcales; f__Intrasporangiaceae","Actinomycetota","Others",0.00308103037011611
+"OTU_1958","d__Bacteria; p__Bacillota; c__Bacilli; o__Lactobacillales; f__Lactobacillaceae; g__Lactiplantibacillus","Bacillota","Lactiplantibacillus",0.00292873186238598
+"OTU_1943","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Burkholderiales; f__Neisseriaceae; g__Neisseria","Pseudomonadota","Neisseria",0.00290327468225687
+"OTU_11229","d__Bacteria; p__Deinococcota; c__Deinococci; o__Deinococcales; f__Deinococcaceae; g__Deinococcus","Deinococcota","Deinococcus",0.00280516471419255
+"OTU_15408","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Hyphomicrobiales; f__Rhizobiaceae; g__Agrobacterium","Pseudomonadota","Agrobacterium",0.00278451734117467
+"OTU_12130","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Mycobacteriales; f__Mycobacteriaceae; g__Mycobacterium","Actinomycetota","Mycobacterium",0.00277930568574874
+"OTU_11616","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Pseudonocardiales; f__Pseudonocardiaceae; g__Pseudonocardia","Actinomycetota","Pseudonocardia",0.00277858958323661
+"OTU_6708","d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Bacteroidales; f__Prevotellaceae; g__Segatella","Bacteroidota","Segatella",0.00272603244482456
+"OTU_5289","d__Bacteria; p__Actinomycetota; c__Rubrobacteria; o__Rubrobacterales; f__Rubrobacteriaceae; g__Rubrobacter","Actinomycetota","Rubrobacter",0.00266479764185098
+"OTU_12097","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Micrococcales; f__Micrococcaceae","Actinomycetota","Others",0.00255865749949718
+"OTU_1934","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Enterobacterales; f__Pasteurellaceae; g__Haemophilus","Pseudomonadota","Haemophilus",0.00255454873352882
+"OTU_21199","d__Bacteria; p__Deinococcota; c__Deinococci; o__Deinococcales; f__Trueperaceae; g__Truepera; s__uncultured_Deinococcus","Deinococcota","Truepera",0.00253083241954129
+"OTU_17075","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Hyphomicrobiales; f__Rhizobiaceae; g__Incertae_Sedis; s__uncultured_organism","Pseudomonadota","Incertae_Sedis",0.00247950172941709
+"OTU_212","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Rickettsiellales; f__Rickettsiellaceae; g__Incertae_Sedis; s__Rickettsiella_sp.","Pseudomonadota","Incertae_Sedis",0.00246216621824205
+"OTU_6806","d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Flavobacteriales; f__Weeksellaceae; g__Chryseobacterium; s__Chryseobacterium_hominis","Bacteroidota","Chryseobacterium",0.00244044990304715
+"OTU_1933","d__Bacteria; p__Bacillota; c__Negativicutes; o__Veillonellales-Selenomonadales; f__Veillonellaceae; g__Veillonella","Bacillota","Veillonella",0.00242277942598633
+"OTU_2030","d__Bacteria; p__Bacillota; c__Bacilli; o__Bacillales; f__Bacillaceae","Bacillota","Others",0.00238551035246715
+"OTU_7021","d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Flavobacteriales; f__Weeksellaceae; g__Chryseobacterium","Bacteroidota","Chryseobacterium",0.0023475812238524
+"OTU_11585","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Frankiales; f__Geodermatophilaceae","Actinomycetota","Others",0.00232124953153989
+"OTU_152","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Pseudomonadales; f__Moraxellaceae; g__Acinetobacter; s__Acinetobacter_marinus","Pseudomonadota","Acinetobacter",0.00230192297669801
+"OTU_12031","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Micrococcales; f__Micrococcaceae; g__Kocuria; s__Rothia_kristinae","Actinomycetota","Kocuria",0.0022747996942037
+"OTU_20631","d__Bacteria; p__Bacillota; c__Clostridia; o__Peptostreptococcales-Tissierellales; f__Peptostreptococcaceae; g__Romboutsia","Bacillota","Romboutsia",0.00227289341796375
+"OTU_10914","d__Bacteria; p__Deinococcota; c__Deinococci; o__Deinococcales; f__Deinococcaceae; g__Deinococcus; s__uncultured_organism","Deinococcota","Deinococcus",0.00221757578051358
+"OTU_12956","d__Bacteria; p__Fusobacteriota; c__Fusobacteriia; o__Fusobacteriales; f__Fusobacteriaceae; g__Fusobacterium; s__Fusobacterium_periodonticum","Fusobacteriota","Fusobacterium",0.00217938037674081
+"OTU_1923","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Pseudomonadales; f__Pseudomonadaceae; g__Pseudomonas","Pseudomonadota","Pseudomonas",0.00214175205538103
+"OTU_2011","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Enterobacterales; f__Erwiniaceae; g__Pantoea","Pseudomonadota","Pantoea",0.00214046226057623
+"OTU_17086","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Acetobacterales; f__Acetobacteraceae","Pseudomonadota","Others",0.00210397415534097
+"OTU_414","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Pseudomonadales; f__Pseudomonadaceae; g__Pseudomonas","Pseudomonadota","Pseudomonas",0.00208078576526518
+"OTU_1824","d__Bacteria; p__Bacillota; c__Bacilli; o__Lactobacillales; f__Streptococcaceae; g__Streptococcus; s__Streptococcus_salivarius","Bacillota","Streptococcus",0.00206120067061329
+"OTU_11707","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Micrococcales; f__Brevibacteriaceae; g__Brevibacterium","Actinomycetota","Brevibacterium",0.00204920163481067
+"OTU_17066","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Sphingomonadales; f__Sphingomonadaceae; g__Sphingomonas","Pseudomonadota","Sphingomonas",0.00202873414167901
+"OTU_17071","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Sphingomonadales; f__Sphingomonadaceae; g__Sphingomonas","Pseudomonadota","Sphingomonas",0.00199726320352469
+"OTU_1979","d__Bacteria; p__Bacillota; c__Bacilli; o__Bacillales; f__Bacillaceae; g__Priestia","Bacillota","Priestia",0.00196829982203509
+"OTU_338","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Enterobacterales; f__Enterobacteriaceae; g__Escherichia-Shigella","Pseudomonadota","Escherichia-Shigella",0.0019402621409471
+"OTU_17931","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Caulobacterales; f__Caulobacteraceae; g__Brevundimonas","Pseudomonadota","Brevundimonas",0.00191461831320969
+"OTU_3757","d__Bacteria; p__Bacillota; c__Bacilli; o__Lactobacillales; f__Lactobacillaceae; g__Pediococcus","Bacillota","Pediococcus",0.0019071516710645
+"OTU_6745","d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Flavobacteriales; f__Weeksellaceae; g__Chryseobacterium","Bacteroidota","Chryseobacterium",0.00187155110518684
+"OTU_279","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Pseudomonadales; f__Moraxellaceae; g__Acinetobacter","Pseudomonadota","Acinetobacter",0.00186550578379162
+"OTU_13010","d__Bacteria; p__Cyanobacteriota; c__Cyanobacteriia; o__Cyanobacteriales; f__Chroococcidiopsaceae; g__Aliterella","Cyanobacteriota","Aliterella",0.00183662851719912
+"OTU_16171","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Hyphomicrobiales; f__Rhizobiaceae","Pseudomonadota","Others",0.00181731095257499
+"OTU_6892","d__Bacteria; p__Bacteroidota; c__Bacteroidia; o__Flavobacteriales; f__Weeksellaceae; g__Cloacibacterium","Bacteroidota","Cloacibacterium",0.00176297593782772
+"OTU_17051","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Sphingomonadales; f__Sphingomonadaceae; g__Novosphingobium","Pseudomonadota","Novosphingobium",0.0017582046055574
+"OTU_12185","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Micrococcales; f__Intrasporangiaceae","Actinomycetota","Others",0.00174310232001393
+"OTU_17522","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Hyphomicrobiales; f__Beijerinckiaceae; g__Methylobacterium","Pseudomonadota","Methylobacterium",0.00173817477529421
+"OTU_17588","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Sphingomonadales; f__Sphingomonadaceae; g__Sphingomonas","Pseudomonadota","Sphingomonas",0.00173587045229204
+"OTU_1972","d__Bacteria; p__Bacillota; c__Bacilli; o__Exiguobacterales; f__Exiguobacteraceae; g__Exiguobacterium","Bacillota","Exiguobacterium",0.00169737404935416
+"OTU_17841","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Sphingomonadales; f__Sphingomonadaceae; g__Sphingomonas","Pseudomonadota","Sphingomonas",0.00168738653600213
+"OTU_1939","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Pseudomonadales; f__Pseudomonadaceae; g__Pseudomonas","Pseudomonadota","Pseudomonas",0.00168673768576827
+"OTU_22158","d__Bacteria","Others","Others",0.00164552668629283
+"OTU_17155","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Hyphomicrobiales; f__Beijerinckiaceae; g__Methylobacterium","Pseudomonadota","Methylobacterium",0.0016228106281488
+"OTU_11687","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Mycobacteriales; f__Nocardiaceae; g__Gordonia","Actinomycetota","Gordonia",0.00161970382257715
+"OTU_2108","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Enterobacterales; f__Enterobacteriaceae","Pseudomonadota","Others",0.00159440997776857
+"OTU_11751","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Kitasatosporales; f__Streptomycetaceae; g__Streptomyces","Actinomycetota","Streptomyces",0.00156407418177983
+"OTU_21133","d__Bacteria; p__Pseudomonadota; c__Alphaproteobacteria; o__Rhodobacterales; f__Paracoccaceae; g__Rubellimicrobium","Pseudomonadota","Rubellimicrobium",0.00154901745152018
+"OTU_2576","d__Bacteria; p__Bacillota; c__Bacilli; o__Lactobacillales; f__Lactobacillaceae; g__Weissella","Bacillota","Weissella",0.0015390615375862
+"OTU_197","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Pseudomonadales; f__Moraxellaceae; g__Acinetobacter","Pseudomonadota","Acinetobacter",0.00152532284252862
+"OTU_1955","d__Bacteria; p__Pseudomonadota; c__Gammaproteobacteria; o__Burkholderiales; f__Comamonadaceae","Pseudomonadota","Others",0.00145138643625549
+"OTU_12133","d__Bacteria; p__Actinomycetota; c__Actinobacteria; o__Frankiales; f__Incertae_Sedis; g__Incertae_Sedis","Actinomycetota","Incertae_Sedis",0.0014359600183374

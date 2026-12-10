@@ -1,0 +1,6 @@
+"kingdom","model","reference","feature","message"
+"bacteria","without_sampling_batch__with_task","Home","Leucobacter","2026-10-26 17:22:27.529919 WARNING::Fitting problem for feature 578 a warning was issued"
+"bacteria","without_sampling_batch__with_task","Home","Nubsella","2026-10-26 17:22:35.23367 WARNING::Fitting problem for feature 716 a warning was issued"
+"bacteria","without_sampling_batch__with_task","Office","Leucobacter","2026-10-26 17:23:30.063998 WARNING::Fitting problem for feature 578 a warning was issued"
+"bacteria","without_sampling_batch__with_task","Office","Nubsella","2026-10-26 17:23:37.352438 WARNING::Fitting problem for feature 716 a warning was issued"
+"fungi","with_sampling_batch__with_task","Home","Westerdykella","2026-10-26 17:28:57.116081 WARNING::Fitting problem for feature 801 a warning was issued"

@@ -1,0 +1,101 @@
+"OTU_ID","taxonomy","Phylum","Genus","mean_relative"
+"OTU_7793","k__Fungi; p__Basidiomycota; c__Wallemiomycetes; o__Wallemiales; f__Wallemiaceae; g__Wallemia; s__Wallemia_mellicola","Basidiomycota","Wallemia",0.0770009012348656
+"OTU_1994","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Capnodiales; f__Cladosporiaceae; g__Cladosporium","Ascomycota","Cladosporium",0.0746137785183071
+"OTU_1611","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Pleosporales; f__Pleosporaceae; g__Alternaria","Ascomycota","Alternaria",0.0466711513429633
+"OTU_1933","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Talaromyces; s__Talaromyces_funiculosus","Ascomycota","Talaromyces",0.0380700226402312
+"OTU_1681","k__Fungi; p__Basidiomycota; c__Agaricostilbomycetes; o__Agaricostilbales; f__Agaricostilbaceae; g__Sterigmatomyces; s__Sterigmatomyces_halophilus","Basidiomycota","Sterigmatomyces",0.0332339469993141
+"OTU_3748","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Capnodiales; f__Cladosporiaceae; g__Cladosporium; s__Cladosporium_halotolerans","Ascomycota","Cladosporium",0.0290589358250113
+"OTU_1140","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Aspergillus; s__Aspergillus_hordei","Ascomycota","Aspergillus",0.0239355810553365
+"OTU_1252","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Aspergillus; s__Aspergillus_reticulatus","Ascomycota","Aspergillus",0.0177639168441189
+"OTU_4451","k__Fungi; p__Ascomycota; c__Sordariomycetes; o__Hypocreales; f__Nectriaceae; g__Fusarium","Ascomycota","Fusarium",0.0135192240070573
+"OTU_1707","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Aspergillus; s__Aspergillus_flavus","Ascomycota","Aspergillus",0.0127675873993121
+"OTU_5050","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Aspergillus; s__Aspergillus_ruber","Ascomycota","Aspergillus",0.0125002173170569
+"OTU_5021","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Pleosporales; f__Didymellaceae","Ascomycota","Others",0.0114377472156778
+"OTU_5396","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Pleosporales; f__Didymellaceae; g__Nothophoma; s__Nothophoma_variabilis","Ascomycota","Nothophoma",0.011160703019277
+"OTU_4100","k__Fungi; p__Ascomycota; c__Sordariomycetes; o__Trichosphaeriales; f__Trichosphaeriaceae; g__Nigrospora; s__Nigrospora_vesicularifera","Ascomycota","Nigrospora",0.0109084750287279
+"OTU_4379","k__Fungi; p__Basidiomycota; c__Agaricomycetes; o__Agaricales; f__Schizophyllaceae; g__Schizophyllum; s__Schizophyllum_commune","Basidiomycota","Schizophyllum",0.0107211617461412
+"OTU_4094","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Pleosporales; f__Periconiaceae; g__Periconia","Ascomycota","Periconia",0.00926724053324839
+"OTU_5011","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Aspergillus; s__Aspergillus_ruber","Ascomycota","Aspergillus",0.00922209466723571
+"OTU_1138","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Aspergillus; s__Aspergillus_penicillioides","Ascomycota","Aspergillus",0.00897154913132063
+"OTU_3815","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Aspergillus; s__Aspergillus_versicolor","Ascomycota","Aspergillus",0.00894420924351792
+"OTU_3477","k__Fungi; p__Basidiomycota; c__Microbotryomycetes; o__Sporidiobolales; f__Sporidiobolaceae; g__Rhodotorula; s__Rhodotorula_diobovata","Basidiomycota","Rhodotorula",0.00861781304451943
+"OTU_4739","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Mycosphaerellales; f__Mycosphaerellaceae","Ascomycota","Others",0.00847438378696984
+"OTU_4310","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Pleosporales; f__Cucurbitariaceae; g__Neocucurbitaria; s__Neocucurbitaria_sp","Ascomycota","Neocucurbitaria",0.00800764283058411
+"OTU_6658","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Aspergillus; s__Aspergillus_ruber","Ascomycota","Aspergillus",0.00771054938312801
+"OTU_3803","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Penicillium","Ascomycota","Penicillium",0.00770760508751849
+"OTU_1717","k__Fungi; p__Ascomycota; c__Sordariomycetes; o__Hypocreales; f__Cordycipitaceae","Ascomycota","Others",0.00765292531191307
+"OTU_4386","k__Fungi; p__Ascomycota; c__Saccharomycetes; o__Saccharomycetales; f__Saccharomycetales_fam_Incertae_sedis; g__Candida; s__Candida_hyderabadensis","Ascomycota","Candida",0.00703518405212469
+"OTU_1029","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Aspergillus; s__Aspergillus_penicillioides","Ascomycota","Aspergillus",0.00697111057147937
+"OTU_2073","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Aspergillus; s__Aspergillus_hordei","Ascomycota","Aspergillus",0.00679248997116834
+"OTU_7381","k__Fungi; p__Ascomycota; c__Leotiomycetes; o__Helotiales; f__Helotiales_fam_Incertae_sedis; g__Amphobotrys; s__Amphobotrys_ricini","Ascomycota","Amphobotrys",0.00672364953572664
+"OTU_1790","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Chaetothyriales; f__Trichomeriaceae; g__Knufia; s__Knufia_epidermidis","Ascomycota","Knufia",0.00670738580759785
+"OTU_3144","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Aspergillus; s__Aspergillus_gracilis","Ascomycota","Aspergillus",0.00598967870163854
+"OTU_1582","k__Fungi; p__Ascomycota; c__Sordariomycetes; o__Hypocreales; f__Cordycipitaceae; g__Engyodontium; s__Engyodontium_album","Ascomycota","Engyodontium",0.00574670421157652
+"OTU_2009","k__Fungi; p__Ascomycota; c__Sordariomycetes; o__Hypocreales; f__Hypocreales_fam_Incertae_sedis; g__Acremonium; s__Acremonium_sclerotigenum","Ascomycota","Acremonium",0.00565374859304731
+"OTU_3586","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Capnodiales; f__Cladosporiaceae; g__Toxicocladosporium; s__Toxicocladosporium_irritans","Ascomycota","Toxicocladosporium",0.00559388124898702
+"OTU_8263","k__Fungi; p__Basidiomycota; c__Wallemiomycetes; o__Wallemiales; f__Wallemiaceae; g__Wallemia; s__Wallemia_mellicola","Basidiomycota","Wallemia",0.00555868990622559
+"OTU_2407","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Aspergillus; s__Aspergillus_hordei","Ascomycota","Aspergillus",0.0054026422389209
+"OTU_5731","k__Fungi; p__Basidiomycota; c__Cystobasidiomycetes; o__Cystobasidiales; f__Cystobasidiaceae; g__Cystobasidium; s__Cystobasidium_minuta","Basidiomycota","Cystobasidium",0.00501679930952062
+"OTU_2133","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Aspergillus; s__Aspergillus_welwitschiae","Ascomycota","Aspergillus",0.00494599601033924
+"OTU_3907","k__Fungi; p__Basidiomycota; c__Tremellomycetes; o__Filobasidiales; f__Filobasidiaceae; g__Naganishia","Basidiomycota","Naganishia",0.00488949357554698
+"OTU_5966","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Aspergillus; s__Aspergillus_subversicolor","Ascomycota","Aspergillus",0.00477957320612481
+"OTU_1597","k__Fungi; p__Basidiomycota; c__Agaricomycetes; o__Polyporales; f__Polyporaceae; g__Trametes; s__Trametes_versicolor","Basidiomycota","Trametes",0.00476092600059783
+"OTU_1264","k__Fungi; p__Basidiomycota; c__Agaricomycetes; o__Russulales; f__Peniophoraceae; g__Peniophora; s__Peniophora_incarnata","Basidiomycota","Peniophora",0.00424805774632959
+"OTU_7479","k__Fungi; p__Ascomycota; c__Leotiomycetes; o__Helotiales; f__Helotiales_fam_Incertae_sedis; g__Amphobotrys; s__Amphobotrys_ricini","Ascomycota","Amphobotrys",0.00412972510373735
+"OTU_1240","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Aspergillus","Ascomycota","Aspergillus",0.00392755013855014
+"OTU_4389","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Pleosporales; f__Corynesporascaceae; g__Corynespora; s__Corynespora_cassiicola","Ascomycota","Corynespora",0.00378874763124408
+"OTU_5365","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Pleosporales; f__Didymellaceae; g__Vacuiphoma; s__Vacuiphoma_bulgarica","Ascomycota","Vacuiphoma",0.00370083937661691
+"OTU_422","k__Fungi; p__Basidiomycota; c__Agaricomycetes; o__Agaricales; f__Psathyrellaceae; g__Coprinellus; s__Coprinellus_domesticus","Basidiomycota","Coprinellus",0.00369747446734888
+"OTU_1541","k__Fungi; p__Basidiomycota; c__Agaricomycetes; o__Russulales; f__Russulales_fam_Incertae_sedis; g__Russulales_gen_Incertae_sedis; s__Russulales_sp","Basidiomycota","Russulales_gen_Incertae_sedis",0.00368808076230898
+"OTU_4560","k__Fungi; p__Ascomycota; c__Sordariomycetes; o__Hypocreales; f__Nectriaceae; g__Fusarium","Ascomycota","Fusarium",0.00366396557922146
+"OTU_921","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Chaetothyriales; f__Trichomeriaceae; g__Trichomerium; s__Trichomerium_cicatricatum","Ascomycota","Trichomerium",0.00366270373824595
+"OTU_5838","k__Fungi; p__Basidiomycota; c__Cystobasidiomycetes; o__Cystobasidiales; f__Cystobasidiaceae; g__Cystobasidium","Basidiomycota","Cystobasidium",0.00361391255385958
+"OTU_1239","k__Fungi; p__Basidiomycota; c__Agaricomycetes; o__Russulales; f__Peniophoraceae; g__Peniophora; s__Peniophora_nuda","Basidiomycota","Peniophora",0.00354815661858024
+"OTU_3921","k__Fungi; p__Ascomycota; c__Sordariomycetes; o__Hypocreales; f__Hypocreales_fam_Incertae_sedis; g__Acremonium; s__Acremonium_sclerotigenum","Ascomycota","Acremonium",0.00353680004980066
+"OTU_2981","k__Fungi; p__Basidiomycota; c__Tremellomycetes; o__Cystofilobasidiales; f__Mrakiaceae; g__Mrakia","Basidiomycota","Mrakia",0.0034680998189118
+"OTU_3926","k__Fungi; p__Basidiomycota; c__Tremellomycetes; o__Filobasidiales; f__Filobasidiaceae; g__Naganishia; s__Naganishia_diffluens","Basidiomycota","Naganishia",0.00328625451388558
+"OTU_1220","k__Fungi","Others","Others",0.00328008551356087
+"OTU_6912","k__Fungi; p__Basidiomycota; c__Tremellomycetes; o__Trichosporonales; f__Trichosporonaceae; g__Trichosporon; s__Trichosporon_asahii","Basidiomycota","Trichosporon",0.00324643642088061
+"OTU_1881","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Pleosporales; f__Periconiaceae; g__Periconia; s__Periconia_celtidis","Ascomycota","Periconia",0.00324363232982392
+"OTU_482","k__Fungi; p__Basidiomycota; c__Agaricomycetes; o__Agaricales; f__Psathyrellaceae; g__Coprinellus","Basidiomycota","Coprinellus",0.00319231746348653
+"OTU_3615","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Pleosporales; f__Pleosporaceae; g__Curvularia; s__Curvularia_sorghina","Ascomycota","Curvularia",0.0030968381630063
+"OTU_4081","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Pleosporales; f__Periconiaceae; g__Periconia; s__Periconia_epilithographicola","Ascomycota","Periconia",0.00309094957178725
+"OTU_1348","k__Fungi; p__Basidiomycota; c__Agaricomycetes; o__Polyporales; f__Phanerochaetaceae; g__Bjerkandera; s__Bjerkandera_adusta","Basidiomycota","Bjerkandera",0.00292859269960502
+"OTU_5121","k__Fungi; p__Basidiomycota; c__Cystobasidiomycetes; o__Cystobasidiomycetes_ord_Incertae_sedis; f__Symmetrosporaceae; g__Symmetrospora; s__Symmetrospora_foliicola","Basidiomycota","Symmetrospora",0.00291737633537826
+"OTU_552","k__Fungi; p__Basidiomycota; c__Agaricomycetes; o__Agaricales; f__Psathyrellaceae; g__Coprinopsis; s__Coprinopsis_atramentaria","Basidiomycota","Coprinopsis",0.00262995700206774
+"OTU_1990","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Aspergillus","Ascomycota","Aspergillus",0.00251218517768684
+"OTU_760","k__Fungi; p__Ascomycota; c__Sordariomycetes; o__Hypocreales; f__Clavicipitaceae; g__Ustilaginoidea; s__Ustilaginoidea_virens","Ascomycota","Ustilaginoidea",0.00250839965476031
+"OTU_5597","k__Fungi; p__Basidiomycota; c__Tremellomycetes; o__Filobasidiales; f__Filobasidiaceae; g__Filobasidium; s__Filobasidium_magnum","Basidiomycota","Filobasidium",0.00237296205672228
+"OTU_4089","k__Fungi; p__Basidiomycota; c__Microbotryomycetes; o__Sporidiobolales; f__Sporidiobolaceae; g__Rhodotorula","Basidiomycota","Rhodotorula",0.00234632319168374
+"OTU_3621","k__Fungi; p__Ascomycota; c__Sordariomycetes; o__Hypocreales; f__Stachybotryaceae; g__Cymostachys; s__Cymostachys_coffeicola","Ascomycota","Cymostachys",0.00233664907753817
+"OTU_1431","k__Fungi; p__Basidiomycota; c__Agaricomycetes; o__Polyporales; f__Polyporaceae; g__Trametes; s__Trametes_villosa","Basidiomycota","Trametes",0.00233005946355495
+"OTU_5129","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Pleosporales","Ascomycota","Others",0.0023151977809545
+"OTU_3298","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Pleosporales; f__Pleosporaceae; g__Curvularia","Ascomycota","Curvularia",0.00225757370973956
+"OTU_2177","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Aspergillus; s__Aspergillus_hordei","Ascomycota","Aspergillus",0.00222238236697813
+"OTU_5238","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Pleosporales; f__Didymellaceae; g__Epicoccum; s__Epicoccum_thailandicum","Ascomycota","Epicoccum",0.00221775561673459
+"OTU_808","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Pleosporales; f__Didymosphaeriaceae; g__Pseudopithomyces; s__Pseudopithomyces_rosae","Ascomycota","Pseudopithomyces",0.00220724027527201
+"OTU_3413","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Capnodiales; f__Cladosporiaceae; g__Cladosporium; s__Cladosporium_sphaerospermum","Ascomycota","Cladosporium",0.00218452713771284
+"OTU_1652","k__Fungi; p__Basidiomycota; c__Agaricomycetes; o__Polyporales; f__Ganodermataceae; g__Ganoderma; s__Ganoderma_eickeri","Basidiomycota","Ganoderma",0.00218144263755048
+"OTU_7771","k__Fungi; p__Basidiomycota; c__Tremellomycetes; o__Tremellales; f__Rhynchogastremataceae; g__Papiliotrema; s__Papiliotrema_horticola","Basidiomycota","Papiliotrema",0.00213615656698497
+"OTU_508","k__Fungi; p__Basidiomycota; c__Agaricomycetes; o__Agaricales; f__Pleurotaceae; g__Pleurotus; s__Pleurotus_ostreatus","Basidiomycota","Pleurotus",0.00211807017966933
+"OTU_5251","k__Fungi; p__Basidiomycota; c__Cystobasidiomycetes; o__Cystobasidiomycetes_ord_Incertae_sedis; f__Symmetrosporaceae; g__Symmetrospora; s__Symmetrospora_symmetrica","Basidiomycota","Symmetrospora",0.00208876742812694
+"OTU_3930","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Capnodiales; f__Cladosporiaceae; g__Cladosporium; s__Cladosporium_herbarum","Ascomycota","Cladosporium",0.00199819528699592
+"OTU_5490","k__Fungi; p__Ascomycota; c__Sordariomycetes; o__Glomerellales; f__Plectosphaerellaceae; g__Plectosphaerella","Ascomycota","Plectosphaerella",0.00189570575887397
+"OTU_7815","k__Fungi; p__Basidiomycota; c__Tremellomycetes; o__Tremellales; f__Trimorphomycetaceae; g__Saitozyma; s__Saitozyma_flava","Basidiomycota","Saitozyma",0.0018518217338368
+"OTU_1183","k__Fungi; p__Basidiomycota; c__Agaricomycetes; o__Polyporales; f__Meruliaceae","Basidiomycota","Others",0.00180905934522231
+"OTU_7894","k__Fungi; p__Basidiomycota; c__Tremellomycetes; o__Tremellales; f__Rhynchogastremataceae; g__Bandoniozyma; s__Bandoniozyma_noutii","Basidiomycota","Bandoniozyma",0.00176335266099829
+"OTU_1816","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Pleosporales; f__Didymosphaeriaceae; g__Paraconiothyrium; s__Paraconiothyrium_brasiliense","Ascomycota","Paraconiothyrium",0.00174722913742233
+"OTU_1277","k__Fungi","Others","Others",0.00169128752084141
+"OTU_2920","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Pleosporales; f__Pleosporaceae; g__Curvularia; s__Curvularia_verruculosa","Ascomycota","Curvularia",0.00165819924637249
+"OTU_3543","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Dothideales; f__Saccotheciaceae","Ascomycota","Others",0.00161389460767682
+"OTU_1936","k__Fungi; p__Ascomycota; c__Saccharomycetes; o__Saccharomycetales; f__Debaryomycetaceae; g__Debaryomyces","Ascomycota","Debaryomyces",0.00160674417548226
+"OTU_1117","k__Fungi; p__Basidiomycota; c__Agaricomycetes; o__Polyporales; f__Irpicaceae; g__Irpex; s__Irpex_lacteus","Basidiomycota","Irpex",0.00159314433385732
+"OTU_3666","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Pleosporales; f__Torulaceae; g__Torula; s__Torula_chromolaenae","Ascomycota","Torula",0.00158403103792309
+"OTU_890","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Pleosporales; f__Didymosphaeriaceae; g__Pseudopithomyces; s__Pseudopithomyces_karoo","Ascomycota","Pseudopithomyces",0.00155991585483557
+"OTU_3911","k__Fungi; p__Ascomycota; c__Eurotiomycetes; o__Eurotiales; f__Aspergillaceae; g__Penicillium","Ascomycota","Penicillium",0.00154757785418614
+"OTU_5367","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Pleosporales; f__Phaeosphaeriaceae; g__Phaeosphaeria; s__Phaeosphaeria_oryzae","Ascomycota","Phaeosphaeria",0.00153916558101608
+"OTU_3842","k__Fungi; p__Ascomycota; c__Dothideomycetes; o__Mycosphaerellales; f__Teratosphaeriaceae; g__Eupenidiella","Ascomycota","Eupenidiella",0.00149570216963741
+"OTU_4712","k__Fungi; p__Ascomycota; c__Leotiomycetes; o__Helotiales; f__Sclerotiniaceae; g__Botrytis; s__Botrytis_caroliniana","Ascomycota","Botrytis",0.00146738084996486
+"OTU_7434","k__Fungi; p__Basidiomycota; c__Tremellomycetes; o__Tremellales; f__Bulleribasidiaceae; g__Hannaella; s__Hannaella_oryzae","Basidiomycota","Hannaella",0.00145546346297394
+"OTU_1995","k__Fungi; p__Ascomycota; c__Sordariomycetes; o__Microascales; f__Microascaceae; g__Microascus; s__Microascus_gracilis","Ascomycota","Microascus",0.00144242443956034
+"OTU_6073","k__Fungi; p__Basidiomycota; c__Wallemiomycetes; o__Wallemiales; f__Wallemiaceae; g__Wallemia","Basidiomycota","Wallemia",0.00140849493777442

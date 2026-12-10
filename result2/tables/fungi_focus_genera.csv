@@ -1,0 +1,4 @@
+"feature","metadata","value","coef","stderr","N","N.not.0","pval","qval","contrast","model","task_model","q_all_three_BH","supported","fit_review_required","q_validated_all_three_BH","supported_validated"
+"Malassezia","env","Vehicle",2.03331495753927,0.519037510457508,158,118,0.000140526642608191,0.00283464281535641,"Vehicle vs Home","with_sampling_batch","with_task",0.00255117853382076,TRUE,FALSE,0.00255117853382076,TRUE
+"Malassezia","env","Office",0.0682017393668435,0.545681251928728,158,118,0.900707904751566,0.953540784165859,"Office vs Home","with_sampling_batch","with_task",0.957317183311071,FALSE,FALSE,0.958555093461904,FALSE
+"Malassezia","env","Vehicle",1.9651132181724,0.596888221315228,158,118,0.0012560038467695,0.0130846983024215,"Vehicle vs Office","with_sampling_batch","with_task",0.0120895115811818,TRUE,FALSE,0.0120895115811818,TRUE

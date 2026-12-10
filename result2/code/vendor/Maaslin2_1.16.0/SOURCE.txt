@@ -1,0 +1,3 @@
+Official unmodified source: https://bioconductor.uib.no/packages/3.18/bioc/src/contrib/Maaslin2_1.16.0.tar.gz
+Tarball SHA256: 38261a85db7dce552590110eed241e679307f5e6c0b67f1667d68c65c86e25b5
+LM/TSS/LOG execution path only. Optional unused model/normalization dependencies were not fully installed.

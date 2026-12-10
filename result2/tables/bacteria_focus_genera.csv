@@ -1,0 +1,7 @@
+"feature","metadata","value","coef","stderr","N","N.not.0","pval","qval","contrast","model","task_model","q_all_three_BH","supported","fit_review_required","q_validated_all_three_BH","supported_validated"
+"Staphylococcus","env","Vehicle",-1.99595311482948,0.451456825593507,158,158,1.97082998009468e-05,0.00226444342610878,"Vehicle vs Home","with_sampling_batch","with_task",0.00512112590212295,TRUE,FALSE,0.00512112590212295,TRUE
+"Staphylococcus","env","Office",-1.7633768440279,0.471349239519138,158,158,0.000262452800100945,0.0130761881820205,"Office vs Home","with_sampling_batch","with_task",0.0216235502131949,TRUE,FALSE,0.0216235502131949,TRUE
+"Pseudomonas","env","Vehicle",-0.450927218244501,0.3516515717575,158,158,0.201878139695592,0.540107020601666,"Vehicle vs Home","with_sampling_batch","with_task",0.598721998148999,FALSE,FALSE,0.598721998148999,FALSE
+"Pseudomonas","env","Office",0.462822243105852,0.366399654190522,158,158,0.208540844873871,0.548356207489428,"Office vs Home","with_sampling_batch","with_task",0.608532806720718,FALSE,FALSE,0.608532806720718,FALSE
+"Pseudomonas","env","Vehicle",-0.913749461351504,0.403160691283408,158,158,0.0249486302657129,0.231021033545993,"Vehicle vs Office","with_sampling_batch","with_task",0.24860316530259,FALSE,FALSE,0.24860316530259,FALSE
+"Staphylococcus","env","Vehicle",-0.232576270801554,0.517884210597069,158,158,0.654056932441088,0.887487759077932,"Vehicle vs Office","with_sampling_batch","with_task",0.875705238916368,FALSE,FALSE,0.875705238916368,FALSE
