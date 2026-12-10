@@ -1,0 +1,120 @@
+"feature","assigned","mixed_label"
+"-",FALSE,FALSE
+"Algal Parasite--Leaf Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Animal Endosymbiont",TRUE,FALSE
+"Animal Endosymbiont-Animal Pathogen-Endophyte-Plant Pathogen-Undefined Saprotroph",TRUE,TRUE
+"Animal Endosymbiont-Undefined Saprotroph",TRUE,TRUE
+"Animal Parasite-Fungal Parasite",TRUE,TRUE
+"Animal Pathogen",TRUE,FALSE
+"Animal Pathogen-Clavicipitaceous Endophyte-Fungal Parasite",TRUE,TRUE
+"Animal Pathogen-Dung Saprotroph-Endophyte-Epiphyte-Plant Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Animal Pathogen-Dung Saprotroph-Endophyte-Lichen Parasite-Plant Pathogen-Undefined Saprotroph",TRUE,TRUE
+"Animal Pathogen-Dung Saprotroph-Endophyte-Plant Saprotroph-Soil Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Animal Pathogen-Endophyte-Epiphyte-Plant Pathogen-Undefined Saprotroph",TRUE,TRUE
+"Animal Pathogen-Endophyte-Ericoid Mycorrhizal-Plant Pathogen-Wood Saprotroph",TRUE,TRUE
+"Animal Pathogen-Endophyte-Fungal Parasite-Lichen Parasite-Plant Pathogen-Wood Saprotroph",TRUE,TRUE
+"Animal Pathogen-Endophyte-Fungal Parasite-Plant Pathogen-Wood Saprotroph",TRUE,TRUE
+"Animal Pathogen-Endophyte-Fungal Parasite-Plant Pathogen=Wood Saprotroph",TRUE,TRUE
+"Animal Pathogen-Endophyte-Lichen Parasite-Plant Pathogen-Soil Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Animal Pathogen-Endophyte-Lichen Parasite-Plant Pathogen-Wood Saprotroph",TRUE,TRUE
+"Animal Pathogen-Endophyte-Plant Pathogen-Undefined Saprotroph",TRUE,TRUE
+"Animal Pathogen-Endophyte-Plant Pathogen-Wood Saprotroph",TRUE,TRUE
+"Animal Pathogen-Endophyte-Plant Saprotroph-Soil Saprotroph",TRUE,TRUE
+"Animal Pathogen-Fungal Parasite-Undefined Saprotroph",TRUE,TRUE
+"Animal Pathogen-Lichen Parasite-Plant Pathogen-Undefined Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Animal Pathogen-Plant Pathogen-Soil Saprotroph-Undefined Saprotroph",TRUE,TRUE
+"Animal Pathogen-Plant Pathogen-Undefined Saprotroph",TRUE,TRUE
+"Animal Pathogen-Plant Pathogen-Wood Saprotroph",TRUE,TRUE
+"Animal Pathogen-Undefined Saprotroph",TRUE,TRUE
+"Arbuscular Mycorrhizal",TRUE,FALSE
+"Bryophyte Parasite-Ectomycorrhizal-Ericoid Mycorrhizal-Undefined Saprotroph",TRUE,TRUE
+"Bryophyte Parasite-Ectomycorrhizal-Ericoid Mycorrhizal-Undefined Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Bryophyte Parasite-Ectomycorrhizal-Litter Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Bryophyte Parasite-Leaf Saprotroph-Soil Saprotroph-Undefined Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Bryophyte Parasite-Litter Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Clavicipitaceous Endophyte-Plant Pathogen",TRUE,TRUE
+"Dung Saprotroph",TRUE,FALSE
+"Dung Saprotroph-Ectomycorrhizal-Litter Saprotroph-Undefined Saprotroph",TRUE,TRUE
+"Dung Saprotroph-Ectomycorrhizal-Soil Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Dung Saprotroph-Endophyte-Litter Saprotroph-Undefined Saprotroph",TRUE,TRUE
+"Dung Saprotroph-Endophyte-Plant Pathogen-Undefined Saprotroph",TRUE,TRUE
+"Dung Saprotroph-Endophyte-Undefined Saprotroph",TRUE,TRUE
+"Dung Saprotroph-Endophyte-Wood Saprotroph",TRUE,TRUE
+"Dung Saprotroph-Ericoid Mycorrhizal-Lichenized",TRUE,TRUE
+"Dung Saprotroph-Plant Parasite-Soil Saprotroph-Undefined Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Dung Saprotroph-Plant Saprotroph",TRUE,TRUE
+"Dung Saprotroph-Plant Saprotroph-Soil Saprotroph",TRUE,TRUE
+"Dung Saprotroph-Plant Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Dung Saprotroph-Soil Saprotroph",TRUE,TRUE
+"Dung Saprotroph-Soil Saprotroph-Undefined Saprotroph",TRUE,TRUE
+"Dung Saprotroph-Undefined Saprotroph",TRUE,TRUE
+"Dung Saprotroph-Undefined Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Dung Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Ectomycorrhizal",TRUE,FALSE
+"Ectomycorrhizal-Endophyte-Ericoid Mycorrhizal-Litter Saprotroph-Orchid Mycorrhizal",TRUE,TRUE
+"Ectomycorrhizal-Fungal Parasite",TRUE,TRUE
+"Ectomycorrhizal-Fungal Parasite-Plant Pathogen-Wood Saprotroph",TRUE,TRUE
+"Ectomycorrhizal-Fungal Parasite-Soil Saprotroph-Undefined Saprotroph",TRUE,TRUE
+"Ectomycorrhizal-Fungal Pathogen-Undefined Saprotroph",TRUE,TRUE
+"Ectomycorrhizal-Orchid Mycorrhizal-Root Associated Biotroph",TRUE,TRUE
+"Ectomycorrhizal-Undefined Saprotroph",TRUE,TRUE
+"Ectomycorrhizal-Undefined Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Ectomycorrhizal-Wood Saprotroph",TRUE,TRUE
+"Endomycorrhizal-Plant Pathogen-Undefined Saprotroph",TRUE,TRUE
+"Endophyte",TRUE,FALSE
+"Endophyte-Fungal Parasite-Plant Pathogen",TRUE,TRUE
+"Endophyte-Leaf Saprotroph-Plant Pathogen",TRUE,TRUE
+"Endophyte-Lichen Parasite-Plant Pathogen-Undefined Saprotroph",TRUE,TRUE
+"Endophyte-Lichen Parasite-Undefined Saprotroph",TRUE,TRUE
+"Endophyte-Lichen Parasite-Wood Saprotroph",TRUE,TRUE
+"Endophyte-Litter Saprotroph-Soil Saprotroph-Undefined Saprotroph",TRUE,TRUE
+"Endophyte-Litter Saprotroph-Undefined Saprotroph",TRUE,TRUE
+"Endophyte-Litter Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Endophyte-Plant Pathogen",TRUE,TRUE
+"Endophyte-Plant Pathogen-Undefined Saprotroph",TRUE,TRUE
+"Endophyte-Plant Pathogen-Wood Saprotroph",TRUE,TRUE
+"Endophyte-Soil Saprotroph",TRUE,TRUE
+"Endophyte-Undefined Saprotroph",TRUE,TRUE
+"Endophyte-Undefined Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Epiphyte",TRUE,FALSE
+"Epiphyte-Leaf Saprotroph-Lichen Parasite-Lichenized-Plant Pathogen-Wood Saprotroph",TRUE,TRUE
+"Epiphyte-Plant Pathogen",TRUE,TRUE
+"Epiphyte-Undefined Saprotroph",TRUE,TRUE
+"Ericoid Mycorrhizal",TRUE,FALSE
+"Fungal Parasite",TRUE,FALSE
+"Fungal Parasite-Lichen Parasite",TRUE,TRUE
+"Fungal Parasite-Litter Saprotroph",TRUE,TRUE
+"Fungal Parasite-Plant Pathogen",TRUE,TRUE
+"Fungal Parasite-Plant Pathogen-Plant Saprotroph",TRUE,TRUE
+"Fungal Parasite-Plant Pathogen-Undefined Saprotroph",TRUE,TRUE
+"Fungal Parasite-Undefined Saprotroph",TRUE,TRUE
+"Fungal Parasite-Wood Saprotroph",TRUE,TRUE
+"Leaf Saprotroph",TRUE,FALSE
+"Leaf Saprotroph-Plant Pathogen-Undefined Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Lichen Parasite",TRUE,FALSE
+"Lichen Parasite-Lichenized",TRUE,TRUE
+"Lichen Parasite-Plant Pathogen-Wood Saprotroph",TRUE,TRUE
+"Lichen Parasite-Wood Saprotroph",TRUE,TRUE
+"Lichenized",TRUE,FALSE
+"Lichenized-Undefined Saprotroph",TRUE,TRUE
+"Lichenized-Wood Saprotroph",TRUE,TRUE
+"Litter Saprotroph-Plant Pathogen",TRUE,TRUE
+"Litter Saprotroph-Soil Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Orchid Mycorrhizal",TRUE,FALSE
+"Orchid Mycorrhizal-Plant Pathogen-Wood Saprotroph",TRUE,TRUE
+"Plant Pathogen",TRUE,FALSE
+"Plant Pathogen-Plant Saprotroph",TRUE,TRUE
+"Plant Pathogen-Undefined Parasite-Undefined Saprotroph",TRUE,TRUE
+"Plant Pathogen-Undefined Saprotroph",TRUE,TRUE
+"Plant Pathogen-Wood Saprotroph",TRUE,TRUE
+"Plant Saprotroph",TRUE,FALSE
+"Plant Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Plant pathogenic (?) on polen",TRUE,FALSE
+"Saprotrophic",TRUE,FALSE
+"Soil Saprotroph",TRUE,FALSE
+"Stem Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Undefined Saprotroph",TRUE,FALSE
+"Undefined Saprotroph-Undefined Biotroph",TRUE,TRUE
+"Undefined Saprotroph-Undefined Symbiotroph",TRUE,TRUE
+"Undefined Saprotroph-Wood Saprotroph",TRUE,TRUE
+"Wood Saprotroph",TRUE,FALSE
