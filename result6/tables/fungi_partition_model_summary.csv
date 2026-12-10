@@ -1,0 +1,4 @@
+"env","n_tasks","n_regions","rank","residual_df","R2","adjusted_R2","F","p","max_VIF","variables","permutations","q"
+"Home",20,78,10,10,0.54315131079061,0.131987490502159,1.3210094954599,0.0549,10.2699662504665,"home_floor;home_area_m2;home_years;temp_c;rh_pct;pressure_hpa;day;prop_B2;prop_B3",9999,0.08235
+"Office",20,40,9,11,0.552208227555863,0.226541483960127,1.69562363494303,0.0034,3.35942128054124,"office_area_m2;temp_c;rh_pct;pressure_hpa;day;prop_B2;prop_B3;prop_B4",9999,0.0102
+"Vehicle",20,40,10,10,0.454768138813898,-0.0359405362535929,0.92675789510212,0.6638,6.56718051790264,"car_years;car_filter_months;temp_c;rh_pct;pressure_hpa;day;prop_B2;prop_B3;prop_B4",9999,0.6638

@@ -1,0 +1,3 @@
+"env","task_id","variable","values","action"
+"Office","CF","smoking","yes;no","Conflicting labels -> missing"
+"Office","KX","smoking","yes;no","Conflicting labels -> missing"
