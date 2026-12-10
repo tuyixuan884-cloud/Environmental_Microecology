@@ -1,0 +1,9 @@
+"scenario","model","method","comparison","F","p","q_BH","q_primary_BH"
+"all_regions","sampling_batch","bray","overall",0.55635994356344,0.5511,0.612333333333333,0.629828571428571
+"all_regions","sampling_batch","bray","Home_Office",0.433454786291915,0.4928,0.556083916083916,0.629828571428571
+"all_regions","sampling_batch","bray","Home_Vehicle",1.01492390855138,0.3111,0.421830508474576,0.6222
+"all_regions","sampling_batch","bray","Office_Vehicle",0.088282023039381,0.7432,0.792746666666667,0.7432
+"all_regions","sampling_batch","jaccard","overall",1.27081361490851,0.2646,0.378,0.6222
+"all_regions","sampling_batch","jaccard","Home_Office",0.565358101592086,0.4141,0.49444776119403,0.629828571428571
+"all_regions","sampling_batch","jaccard","Home_Vehicle",1.25217504064999,0.2584,0.372468468468468,0.6222
+"all_regions","sampling_batch","jaccard","Office_Vehicle",1.96450861931299,0.1665,0.296,0.6222
